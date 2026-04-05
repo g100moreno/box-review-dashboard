@@ -4,7 +4,7 @@ An interactive box review experience inspired by [Trendsend by Evereve](https://
 
 ## Live Demo
 
-🔗 [View Live](https://your-vercel-url-here.vercel.app)
+🔗 [View Live](https://box-review-dashboard.vercel.app/)
 
 ## What It Does
 
